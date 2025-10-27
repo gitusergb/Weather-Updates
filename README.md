@@ -55,7 +55,7 @@ This project is a clean and responsive Weather Web Application built using **Rea
 1. Clone the repository:
 
 ```bash
-git clone <https://github.com/gitusergb/.git>
+git clone <https://github.com/gitusergb/Weather-Updates.git>
 ```
 
 
@@ -77,17 +77,19 @@ git clone <https://github.com/gitusergb/.git>
 ## Screenshots / Screen Recordings / Live Demo
 
 - **Screenshots and Screen Recordings:** 
-![Weather App Light Mode]()
 
-![Weather App Dark Mode]()
+
+![Weather App Light Mode](https://i.ibb.co/r2qPYYvn/w1.png)
+
+![Weather App Dark Mode](https://i.ibb.co/N6S9XRBc/w2.png)
 
 ---
 
 
-- **Live Demo:** Deployed on [Netlify]()
+- **Live Demo:** Deployed on [Netlify](https://shiny-melomakarona-bc0061.netlify.app/)
 
 
-- **Code Repository Link:** [GitHub Repository](https://github.com/gitusergb/)
+- **Code Repository Link:** [GitHub Repository](https://github.com/gitusergb/Weather-Updates)
 
 
 ---
