@@ -1,0 +1,120 @@
+body {
+  font-family: Arial, sans-serif;
+  background: url('https://i.ibb.co/jk8zWXcf/1111.png') no-repeat center center fixed;
+  background-size: cover;
+  margin: 0;
+  padding: 0;
+  color: #333;
+  /* overflow: hidden; */
+}
+/* body::-webkit-scrollbar{
+  display: none;
+} */
+
+.container {
+  max-width: 800px;
+  margin: 80px auto;
+  background-color: #e8f5fee3;
+  padding: 20px;
+  opacity: 0.8;
+  border-radius: 10px;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+  text-align: center;
+}
+
+.search-container input[type="text"] {
+  padding: 12px;          
+  width: 70%;             
+  font-size: 1rem;   
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  outline: none;
+}
+button {
+  padding: 10px 20px;
+  background-color: #ffed4d;
+  color: black;
+  border: 1px solid #405a77;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #4f6984;
+  color: white;
+}
+
+.loading {
+  height: 0;
+  width: 0;
+  padding: 5px;
+  border: 7px solid #bebebe;
+  border-right-color: #888;
+  border-radius: 50%;
+  animation: rotate 1s infinite linear;
+  position: absolute;
+  left: 50%;
+  top: 33%;
+}
+
+@keyframes rotate {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.dark-mode {
+  background-color: #4f6984;
+  color: #f4f4f4;
+}
+.dark-mode .heading {
+  color: white;
+}
+
+.toggle-btn {
+  margin-top: 20px;
+  border-radius: 40px;
+  width: 60px; 
+}
+
+@media (max-width: 768px) {
+  .container {
+    margin: 40px 20px;
+    padding: 15px;
+  }
+
+  .search-container input[type="text"] {
+    width: 80%;
+    padding: 12px;
+  }
+
+  button {
+    padding: 8px 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 1.2em;
+    font-weight: 500;
+  }
+
+  .container {
+    margin: 20px 10px;
+    padding: 10px;
+  }
+
+  .search-container input[type="text"] {
+    width: 85%;
+    padding: 10px;
+  }
+
+  button {
+    padding: 6px 12px;
+  }
+
+  .toggle-btn {
+    margin-top: 10px;
+  }
+}
